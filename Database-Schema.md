@@ -1,3 +1,4 @@
+# Database Schema Setup
 
 | Table       | Users     |                  |
 |-------------|-----------|------------------|
@@ -9,6 +10,7 @@
 | createdAt   | timestamp |                  |
 | updatedAt   | timestamp |                  |
 
+------------------------------------------------------------------------------------------------------------------------------------------------------
 
 | Table        | Bookings  |          |
 |--------------|-----------|----------|
@@ -25,6 +27,10 @@
 | createdAt    | timestamp |          |
 | updatedAt    | timestamp |          |
 
+Ref: users.id < watchlists.user_id
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
 | Table       | Watchlists |         |
 |-------------|------------|---------|
 | Column Name | Data Type  | Details |
@@ -34,3 +40,5 @@
 | depart_date | datetime   |         |
 | createdAt   | timestamp  |         |
 | updatedAt   | timestamp  |         |
+
+Ref: users.id < watchlists.user_id
