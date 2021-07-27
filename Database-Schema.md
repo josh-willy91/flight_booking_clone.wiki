@@ -30,7 +30,7 @@
 | createdAt    | timestamp |          |
 | updatedAt    | timestamp |          |
 
-Ref: users.id < watchlists.user_id
+- Ref: users.id < watchlists.user_id
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -44,4 +44,4 @@ Ref: users.id < watchlists.user_id
 | createdAt   | timestamp  |         |
 | updatedAt   | timestamp  |         |
 
-Ref: users.id < watchlists.user_id
+- Ref: users.id < watchlists.user_id
