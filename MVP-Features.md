@@ -1,43 +1,38 @@
 # Feature List
 
-This project is a clone of the Robinhood app. This will have the main features of Robinhood.
+This project is a clone of a flight booking app such as Expedia. 
 
 
 ## 1. User
-
 * Users can sign up, log in, log out, and optionally delete their own account.
-* Non-logged in users do not have accounts
+* Non-logged in users do not have accounts.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (buying or selling)
+* Users can't use certain features without logging in (bookings or watchlists).
 
-## 2. Dashboard + Portfolio
-
-* C: All accounts have a dashboard/portfolio automatically created
-* R: All stocks that are in the portfolio (plus details) and watchlist stocks are accessible
+## 2. Dashboard
+* C: All accounts have a dashboard.
+* R: Bookings and watchlists can be viewed from the dashboard.
 * U: This feature is a passive feature. Other features will update the information displayed.
 * D: Dashboards and Portfolio will be deleted when the account is deleted
 
-## 3. Asset/Stock Detail
+## 3. Bookings
+* Only logged-in users can create/view bookings.
+* C: A user can book a flight with various criteria such as departure city, arrival city, leave date, arrival date, etc. 
+* R: All bookings created for a user can be viewed on their dashboard.
+* U: N/A
+* D: A booking can be deleted which will remove it from the dashboard.
 
-* All users can access these pages, but cannot use the watchlist
-* C: This stock is seeded from an API
-* R: The API will give us the price history and we will display this data in a chart with different time intervals
-* U: Every 15 minutes, we will do a API call to update the price and other company details
-* D: N/A
+## 4. Watchlists
+* Only logged-in users can create/view bookings.
+* C: A user can add to their watchlist which will display flights that meet their criteria.
+* R: All watchlists can be viewed on the users dashboard.
+* U: A watchlist can be updated to meet new criteria.
+* D: Watchlists can be deleted if the user no longer wants to see the results.
 
-## 4. Watchlist
-
-* C: All accounts start with an empty Watchlist
-* R: In the dashboard feature, the Watchlist will be displayed
-* U: On the Asset/Stock Detail Page, there will be a button to add or remove this stock
-* D: Watchlists will be deleted when the account is deleted
-
-## 5. Asset/Stock Search
-
-* All users can use stock acronyms or company name to search for a specific asset
+## 5. flight Search
+* All users can use the flight search feature to find flights base on their criteria.
 
 ## Reach/Bonus
-
-* News
+* Weather
 * Dark Mode
-* Stock rating (buy, sell, hold)
+* Travel suggestions 
