@@ -10,6 +10,9 @@
 | createdAt   | timestamp |                  |
 | updatedAt   | timestamp |                  |
 
+Ref: users has a one to many relationship with bookings
+Ref: users has a one to many relationship with watchlists
+
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 | Table        | Bookings  |          |
