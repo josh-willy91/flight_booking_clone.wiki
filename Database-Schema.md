@@ -1,14 +1,15 @@
 ### Database Schema Setup
 
-| Table       | Users     |                  |
-|-------------|-----------|------------------|
-| Column Name | Data Type | Details          |
-| id          | int       | PK               |
-| first_name  | varchar   | not null         |
-| last_name   | varchar   | not null         |
-| email       | varchar   | not null, unique |
-| createdAt   | timestamp |                  |
-| updatedAt   | timestamp |                  |
+| Table           | Users     |                  |
+|-----------------|-----------|------------------|
+| Column Name     | Data Type | Details          |
+| id              | int       | PK               |
+| first_name      | varchar   | not null         |
+| last_name       | varchar   | not null         |
+| email           | varchar   | not null, unique |
+| hashed_password | string    | not null         |
+| createdAt       | timestamp |                  |
+| updatedAt       | timestamp |                  |
 
 - Ref: users has a one to many relationship with bookings
 - Ref: users has a one to many relationship with watchlists
