@@ -33,6 +33,7 @@
   - 'POST/bookyou/booking'
 
 ### Dashboard
+  - 'GET/bookyou/:userId'
   - 'POST/bookyou/:userId/watchlist'
   - 'DELETE/bookyou/:userId/watchlist'
   - 'DELETE/bookyou/:userId'
