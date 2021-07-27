@@ -1,11 +1,11 @@
 # Landing/Splash Page
-     - As an unauthorized user when I land on the homepage. I want to be able to view a title and a small summary of what the site offers.
-     -  As an authorized user on the homepage, I want to have a button to redirect me to the sign-up page as well as a button to redirect me to the login page. 
+  - All users will be able to view a title and a small summary of what the site offers.
+  - All users will have a button to redirect them to the sign-up page as well as a button to redirect me to the login page. 
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Users
-### Sign Up
+### Sign-Up
   - As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   - When I'm on the /signup page:
   - I would like to be able to enter a username, email, and password on a clearly laid out page.
