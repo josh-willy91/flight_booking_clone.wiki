@@ -1,4 +1,4 @@
-* API ROUTES
+# API ROUTES
    * This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 1.       Nav Bar
 2.       Main Component
@@ -43,3 +43,5 @@
         - `GET /user/:id/account`
         - `PUT /user/:id/account` (change username only)
         - `DELETE /user/:id/account` (delete account)
+
+# Frontend Routes
