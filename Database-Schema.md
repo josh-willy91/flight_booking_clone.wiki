@@ -1,4 +1,4 @@
-# Database Schema Setup
+### Database Schema Setup
 
 | Table       | Users     |                  |
 |-------------|-----------|------------------|
@@ -10,8 +10,8 @@
 | createdAt   | timestamp |                  |
 | updatedAt   | timestamp |                  |
 
-Ref: users has a one to many relationship with bookings
-Ref: users has a one to many relationship with watchlists
+- Ref: users has a one to many relationship with bookings
+- Ref: users has a one to many relationship with watchlists
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
