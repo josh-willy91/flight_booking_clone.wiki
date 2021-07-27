@@ -21,7 +21,7 @@
 | id           | int       | PK       |
 | city_from    | varchar   | not null |
 | city_to      | varchar   | not null |
-| price        | flaot     | not null |
+| price        | float     | not null |
 | flight_num   | varchar   | not null |
 | airline      | varchar   | not null |
 | depart_date  | datetime  | not null |
