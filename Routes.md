@@ -23,12 +23,9 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # API Routes
-### Home
-  - 'GET/bookyou/home'
-
 ### Search
-  - 'GET/bookyou/search'
+  - 'POST/bookyou/search'
+  - 'POST/bookyou/booking'
 
 ### Dashboard
-  - 'GET/bookyou/:userId'
-  - 'POST/bookyou/:userId'
+  - 'POST/bookyou/:userId/watchlist'
