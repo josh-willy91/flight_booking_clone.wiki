@@ -25,28 +25,31 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Dashboard
-  - Displaying Portfolio
-  - As a logged-in user, I want to be able to view a summary of my portfolio details and my watchlist.
-  - As a logged-in user, I want to be able to click on stocks displayed on my dashboard to be redirected to the specific stocks detail page.
+  - Only authorized users will have access to the dashboard.
+  - As a logged-in user, I want to be able to view my bookings and watchlist.
+  - As a logged-in user, I want to be able to interact with my bookings and watchlists by deleting and editing them.
 
+------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Bookings
-  - All users can view a stock details page but only a logged-in user can utilize the watchlist button, buy button or sell button on this stock. 
-  - Stock details are comprised of: 
-     - Price history of stock is displayed as a graph.
-     - The CEO of the company.
-     - Year the company was founded.
-     - Total amount of shares/available shares.
-     - Short description of the company
+  - Only authorized users will have access to add bookings.
+  - All bookings can be viewed on the dashboard page.
+  - A booking can be added by searching for a flight then selecting it book flight button.
+  - All bookings will be able to be deleted, but not edited.
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Watchlists
-     - As a logged-in user, I want to able to add and remove a stock from my watchlist. 
-     - As a logged-in user, I want to able to add and remove a stock to my watchlist from the stock details page by clicking on the watchlist button.
+  - Only authorized users will have access to create watchlists.
+  - All watchlist results can be viewed on the dashboard.
+  - A watchlist can be added by entering the watchlist criteria then the user will start getting the results.
+  - All watchlists will be able to be deleted or edited.
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Search
-     - As a logged-in user, I want to able to find a stock in the search bar with the company ticker or name 
+     - All users will be able to use the search feature on the home page to search flights.
+
+# Bonus:
+  - Display weather for booking destinations
 
