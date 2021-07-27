@@ -1,5 +1,3 @@
-# Feature List
-
 This project is a clone of a flight booking app such as Expedia. 
 
 
