@@ -48,7 +48,7 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Search
-     - All users will be able to use the search feature on the home page to search flights.
+  - All users will be able to use the search feature on the home page to search flights.
 
 # Bonus:
   - Display weather for booking destinations
