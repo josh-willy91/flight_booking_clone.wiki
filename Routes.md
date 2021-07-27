@@ -26,6 +26,8 @@
 ### Home
   - 'GET/bookyou/home'
 
+### Search
+  - 'GET/bookyou/search'
 
 ### Dashboard
   - 'GET/bookyou/:userId'
